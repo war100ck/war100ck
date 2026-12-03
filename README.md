@@ -25,7 +25,7 @@
     <img src="https://img.shields.io/github/followers/war100ck?style=for-the-badge&logo=github&color=0078D6&labelColor=0d1117" alt="GitHub followers" />
   </a>
   <a href="https://github.com/war100ck?tab=repositories">
-    <img src="https://img.shields.io/badge/Public_Repositories-50+-0078D6?style=for-the-badge&logo=github&labelColor=0d1117" alt="Public Repos" />
+    <img src="https://img.shields.io/badge/Public_Repositories-60+-0078D6?style=for-the-badge&logo=github&labelColor=0d1117" alt="Public Repos" />
   </a>
 </div>
 
